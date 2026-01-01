@@ -1,0 +1,6 @@
+tensorflow==2.15.0
+tensorflowjs
+pillow
+matplotlib
+numpy
+split-folders
